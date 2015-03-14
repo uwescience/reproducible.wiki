@@ -22,19 +22,20 @@ Bronze - XX points
 
 **Category One - Reproducibility**
 
-* GitHub or BitBucket account = 1 pt
+* GitHub/BitBucket/GitLab or similar version-controlled open code repository account = 1 pt
 * Publication has complementing repo that can be used to reproduce results = 4 pts each 
+* Code has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
+* Code has a persistent URL (eg. DOI) to a specific release = 1 pt
 * Perform code review for someone else = 2 pts each 
-
 
 **Category Two - Open Data and Code**
 
 * Data in UW ResearchWorks = 1 pt
-* FigShare account = 1 pt
+* Account with Figshare/Zenodo or similar open data repository that issues persistent URLs = 1 pt
 * Raw data for publications is always placed in domain specific, proper repository = 3 pts
 * Raw data is published as soon as generated = 5 pts
+* Raw data is in open formats (eg. CSV, txt, etc.) = 1 pt
 * Online Lab Notebook = 2 pts
-
 
 **Category Three - Open Access Products**
 
