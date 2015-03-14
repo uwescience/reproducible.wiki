@@ -1,5 +1,5 @@
-Proposed system - designed where at least XX points needed from each of 3? categories.
-
+Proposed system - designed where at least XX points needed from each of 3? categories.    
+_for reference and inspiration_ [Catalog of Reproducible Products Form](https://dl.dropboxusercontent.com/u/115356/tmp/CRP-form.pdf)
 
 ---
 
