@@ -1,10 +1,6 @@
-Proposed system - designed where at least XX points needed from each of 3? categories.    
-_for reference and inspiration_ [Catalog of Reproducible Products Form](https://dl.dropboxusercontent.com/u/115356/tmp/CRP-form.pdf)
-
-- See discussion on [Issue #3](https://github.com/uwescience/reproducible/issues/3)
-
+Before making major changes, please engage in the discussion on [Issue #3](https://github.com/uwescience/reproducible/issues/3)
 ---
-Badges will be awarded to individual researchers who self-certify by listing URLs of their research products as evidence of their eligibility for a badge. You can submit your list by making an entry to the [Catalog of Reproducible Products Form](http://goo.gl/hHcFlK) or an entry to the [List of Code Products](https://github.com/uwescience/reproducible/wiki/Code-Products) 
+Badges will be awarded to individual researchers who self-certify by listing URLs of their research products as evidence of their eligibility for a badge. You can submit your list by making an entry to the [Catalog of Reproducible Products Form](http://goo.gl/hHcFlK) or an entry to the [List of Code Products](https://github.com/uwescience/reproducible/wiki/Code-Products)
 
 Gold - XX points
 
