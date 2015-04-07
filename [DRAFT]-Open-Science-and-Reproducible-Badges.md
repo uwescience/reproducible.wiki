@@ -4,10 +4,7 @@ _for reference and inspiration_ [Catalog of Reproducible Products Form](https://
 - See discussion on [Issue #3](https://github.com/uwescience/reproducible/issues/3)
 
 ---
-
-Single Badge ?
-
-or 
+Badges will be awarded to individual researchers who self-certify by listing URLs of their research products as evidence of their eligibility for a badge. You can submit your list by making an entry to the [Catalog of Reproducible Products Form](http://goo.gl/hHcFlK) or an entry to the [List of Code Products](https://github.com/uwescience/reproducible/wiki/Code-Products) 
 
 Gold - XX points
 
