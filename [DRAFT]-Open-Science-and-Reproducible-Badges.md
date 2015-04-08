@@ -64,7 +64,7 @@ Reproducibility and Open Science group at UW have collected some resources to he
 - [Guidelines](http://uwescience.github.io/reproducible/guidelines.html) for Reproducible and Open Science
 - [Goals and benefits](http://uwescience.github.io/reproducible/goals.html) of following these guidelines
 
-More specific topics (contributions to these lists are most welcome!)
+There are a few notes on more specific topics (contributions to these lists are most welcome!)
 
  - [Data](http://uwescience.github.io/reproducible/data.html)
  - [Code](http://uwescience.github.io/reproducible/code.html)
@@ -74,6 +74,10 @@ More specific topics (contributions to these lists are most welcome!)
  - [Virtualization](http://uwescience.github.io/reproducible/virtualization.html)
  - [Other resources](http://uwescience.github.io/reproducible/resources.html)
 
-There are many other helpful resources elsewhere:
+There are also many other helpful resources elsewhere:
 
-[rOpenSci's](https://ropensci.org/) [Reproducibility in Science: A Guide to enhancing reproducibility in scientific results and writing](http://ropensci.github.io/reproducibility-guide/) & [References](http://ropensci.github.io/reproducibility-guide/sections/references/)
+[rOpenSci's](https://ropensci.org/) [Reproducibility in Science: A Guide to enhancing reproducibility in scientific results and writing](http://ropensci.github.io/reproducibility-guide/) & [Further reading](http://ropensci.github.io/reproducibility-guide/sections/references/)
+
+PDF library for V[ictoria Stodden's Reproducible Research Group](https://www.zotero.org/groups/reproducible_research) on Zotero
+
+PDF library for the [Berkeley Institute for Data Science (BIDS) reproducibility working group](https://www.zotero.org/groups/bids-reproducibility) on Zotero
