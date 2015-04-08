@@ -5,9 +5,9 @@ Before making major changes, please engage in the discussion on [Issue #3](https
 
 These are small signals that recognise your efforts to improve the reproducibility and openness of your research. Inspiration from these comes from the [Open Science Framework Badges to Acknowledge Open Practices Project](https://osf.io/tvyxz/). The goals of these badges are to:
 
-- have a low-stakes program to raise the visibility on campus of doing reproducible research and open science
+- have a low-stakes program to raise the visibility on campus of people doing reproducible research and open science
 - provide some simple incentives to working reproducibly and in the open
-- get researchers who are new to these ideas on a trajectory of improvement. They might start at bronze, or with no badge, and they might want to try again the next year and get more recognition.
+- get researchers who are new to these ideas onto a trajectory of improvement. They might start at bronze, or with no badge, and they might want to try again the next year and get more recognition.
 - communicate to people the key principles and tools for reproducible research and open science 
 
 ## How do I get a Reproducible Research & Open Science Badge?
@@ -57,4 +57,23 @@ Use the points scale below to tally up your score. Your total score must include
 | Silver  | 15 points |
 | Bronze  | 5 points  |
 
+## Where to find more information on these topics
 
+Reproducibility and Open Science group at UW have collected some resources to help people get started with making their research more reproducible and open:
+
+- [Guidelines](http://uwescience.github.io/reproducible/guidelines.html) for Reproducible and Open Science
+- [Goals and benefits](http://uwescience.github.io/reproducible/goals.html) of following these guidelines
+
+More specific topics (contributions to these lists are most welcome!)
+
+ - [Data](http://uwescience.github.io/reproducible/data.html)
+ - [Code](http://uwescience.github.io/reproducible/code.html)
+ - [Git resources](http://uwescience.github.io/reproducible/git.html)
+ - [Notebooks](http://uwescience.github.io/reproducible/notebooks.html) 
+ - [Workflow management systems](http://uwescience.github.io/reproducible/workflow.html)
+ - [Virtualization](http://uwescience.github.io/reproducible/virtualization.html)
+ - [Other resources](http://uwescience.github.io/reproducible/resources.html)
+
+There are many other helpful resources elsewhere:
+
+[rOpenSci's](https://ropensci.org/) [Reproducibility in Science: A Guide to enhancing reproducibility in scientific results and writing](http://ropensci.github.io/reproducibility-guide/) & [References](http://ropensci.github.io/reproducibility-guide/sections/references/)
