@@ -64,7 +64,7 @@ Reproducibility and Open Science group at UW have collected some resources to he
 - [Guidelines](http://uwescience.github.io/reproducible/guidelines.html) for Reproducible and Open Science
 - [Goals and benefits](http://uwescience.github.io/reproducible/goals.html) of following these guidelines
 
-There are a few notes on more specific topics (contributions to these lists are most welcome!)
+There are a few notes on more specific topics ([contributions](http://uwescience.github.io/reproducible/howto.html) to these lists are most welcome!)
 
  - [Data](http://uwescience.github.io/reproducible/data.html)
  - [Code](http://uwescience.github.io/reproducible/code.html)
