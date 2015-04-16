@@ -1,4 +1,4 @@
-Before making major changes, please engage in the discussion on [Issue #3](https://github.com/uwescience/reproducible/issues/3)
+**Before making major changes, please engage in the discussion on [Issue #3](https://github.com/uwescience/reproducible/issues/3)**
 
 ---
 ## What are Reproducible Research & Open Science Badges?
