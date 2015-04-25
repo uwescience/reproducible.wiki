@@ -78,6 +78,6 @@ There are also many other helpful resources elsewhere:
 
 [rOpenSci's](https://ropensci.org/) [Reproducibility in Science: A Guide to enhancing reproducibility in scientific results and writing](http://ropensci.github.io/reproducibility-guide/) & [Further reading](http://ropensci.github.io/reproducibility-guide/sections/references/)
 
-PDF library for V[ictoria Stodden's Reproducible Research Group](https://www.zotero.org/groups/reproducible_research) on Zotero
+PDF library for [Victoria Stodden's Reproducible Research Group](https://www.zotero.org/groups/reproducible_research) on Zotero
 
 PDF library for the [Berkeley Institute for Data Science (BIDS) reproducibility working group](https://www.zotero.org/groups/bids-reproducibility) on Zotero
