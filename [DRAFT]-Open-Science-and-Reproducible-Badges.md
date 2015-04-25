@@ -16,8 +16,6 @@ Badges will be awarded to individual researchers who self-certify by listing URL
 
 You can submit your list by making an entry to the [Catalog of Reproducible Products Form](http://goo.gl/hHcFlK) or an entry to the [List of Code Products](https://github.com/uwescience/reproducible/wiki/Code-Products)
 
-Badges are good for one academic year. 
-
 Use the points scale below to tally up your score. Your total score must include at least one point from each of the three categories. 
 
 ------
@@ -25,16 +23,17 @@ Use the points scale below to tally up your score. Your total score must include
 
 **Category One - Reproducibility**
 
-* GitHub/BitBucket/GitLab or similar version-controlled open code repository account = 1 pt
-* Publication has complementing repo that can be used to reproduce results = 4 pts each 
-* Code has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
-* Code has a persistent URL (eg. DOI) to a specific release = 1 pt
+* Publication has complementing code & data repositories that can be used to reproduce results = 4 pts each 
+* Code repositories have README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
 * Perform code review for someone else = 2 pts each 
 
 **Category Two - Open Data and Code**
 
+* Code is developed on GitHub/BitBucket/GitLab or similar version-controlled open code repository = 1 pt
+* Code has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
+* Code has a persistent URL (eg. DOI) to a specific release = 1 pt
 * Data in UW ResearchWorks = 1 pt
-* Account with Figshare/Zenodo or similar open data repository that issues persistent URLs = 1 pt
+* Data in Figshare/Zenodo or similar open data repository that issues persistent URLs = 1 pt
 * Raw data for publications is always placed in domain specific, proper repository = 3 pts
 * Raw data is published as soon as generated = 5 pts
 * Raw data is in open formats (eg. CSV, txt, etc.) = 1 pt
