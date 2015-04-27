@@ -44,7 +44,7 @@ Use the points scale below to tally up your score. Your total score must include
 * Preprint in arXiv, bioarXiv, PeerJ Preprint = 1 pt each
 * >75% of papers in last two years are Open Access = 5 pts
 * >50% of papers in last two years are Open Access = 2 pts 
-* Publons account = 1 pt 
+* [Publons](https://publons.com/) account = 1 pt 
 
 -----
 
