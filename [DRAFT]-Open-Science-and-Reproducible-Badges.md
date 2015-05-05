@@ -25,6 +25,7 @@ Use the points scale below to tally up your score. Your total score must include
 
 * Publication has complementing code & data repositories that can be used to reproduce results = 4 pts each 
 * Code repositories have README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
+* Submit your code for review = 2 pts each
 * Perform code review for someone else = 2 pts each 
 
 **Category Two - Open Data and Code**
