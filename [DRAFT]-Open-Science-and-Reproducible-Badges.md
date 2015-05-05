@@ -30,6 +30,7 @@ Use the points scale below to tally up your score. Your total score must include
 * Submit your code for review = 2 pts each
 * Perform code review for someone else = 2 pts each 
 * Have the substantive results of your publication reproduced by someone else using your code and data = 2 pts each
+* Perform a reproducibility review for someone else = 2 pts each
 
 **Category Two - Open Data and Code**
 
