@@ -34,7 +34,7 @@ Use the points scale below to tally up your score. Your total score must include
 **Category Two - Open Data and Code**
 
 * Code is developed on GitHub/BitBucket/GitLab or similar version-controlled open code repository = 1 pt
-* Code has unit tests = 1 pt
+* Code has tests = 1 pt
 * Code has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
 * Code has a persistent URL (eg. DOI) to a specific release = 1 pt
 * Data in UW Institutional Repository (not personal webpage) = 1 pt
