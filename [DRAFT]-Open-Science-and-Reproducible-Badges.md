@@ -47,6 +47,7 @@ Use the points scale below to tally up your score. Your total score must include
 
 **Category Three - Open Access Products**
 
+* Grant proposals & data management plans online & Open Access = 1 pt
 * Preprint in arXiv, bioarXiv, PeerJ Preprint = 1 pt each
 * >75% of papers in last two years are Open Access = 5 pts
 * >50% of papers in last two years are Open Access = 2 pts 
