@@ -32,7 +32,7 @@ Use the points scale below to tally up your score. Your total score must include
 * Code is developed on GitHub/BitBucket/GitLab or similar version-controlled open code repository = 1 pt
 * Code has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
 * Code has a persistent URL (eg. DOI) to a specific release = 1 pt
-* Data in UW ResearchWorks = 1 pt
+* Data in UW Institutional Repository (not personal webpage) = 1 pt
 * Data in Figshare/Zenodo or similar open data repository that issues persistent URLs = 1 pt
 * Raw data for publications is always placed in domain specific, proper repository = 3 pts
 * Raw data is published as soon as generated = 5 pts
