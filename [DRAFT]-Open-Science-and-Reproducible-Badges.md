@@ -25,6 +25,7 @@ Use the points scale below to tally up your score. Your total score must include
 
 * Publication has complementing code & data repositories that can be used to reproduce results = 4 pts each 
 * Code repositories have README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
+* Computational environment has been documented or captured in the research compendium = 1 pt
 * Primary software tools for research are open source = 1 pt
 * Submit your code for review = 2 pts each
 * Perform code review for someone else = 2 pts each 
@@ -36,7 +37,7 @@ Use the points scale below to tally up your score. Your total score must include
 * Code has a persistent URL (eg. DOI) to a specific release = 1 pt
 * Data in UW Institutional Repository (not personal webpage) = 1 pt
 * Data in Figshare/Zenodo or similar open data repository that issues persistent URLs = 1 pt
-* Raw data for publications is always placed in domain specific, proper repository = 3 pts
+* Raw data for publications is placed in domain specific, proper repository = 3 pts
 * Raw data is published as soon as generated = 5 pts
 * Raw data is in open formats (eg. CSV, txt, etc.) = 1 pt
 * Online Lab Notebook = 2 pts
