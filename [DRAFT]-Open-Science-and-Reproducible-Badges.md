@@ -64,7 +64,11 @@ Use the points scale below to tally up your score. Your total score must include
 
 ## Where to find more information on these topics
 
-Reproducibility and Open Science group at UW have collected some resources to help people get started with making their research more reproducible and open:
+If you only read one paper on reproducible research and computational methods, it probably should be this one:
+
+Stodden, V and Miguez, S 2014. Best Practices for Computational Science: Software Infrastructure and Environments for Reproducible and Extensible Research. _Journal of Open Research Software_ 2(1):e21, DOI: [http://dx.doi.org/10.5334/jors.ay](http://dx.doi.org/10.5334/jors.ay)
+
+If you want to read more, the UW Reproducibility and Open Science group at UW have collected some resources to help people get started with making their research more reproducible and open:
 
 - [Guidelines](http://uwescience.github.io/reproducible/guidelines.html) for Reproducible and Open Science
 - [Goals and benefits](http://uwescience.github.io/reproducible/goals.html) of following these guidelines
