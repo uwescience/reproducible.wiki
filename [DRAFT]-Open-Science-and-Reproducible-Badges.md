@@ -34,24 +34,23 @@ Use the points scale below to tally up your score. Your total score must include
 
 **Category Two - Open Data and Code**
 
-* Code is developed on GitHub/BitBucket/GitLab or similar version-controlled open code repository = 1 pt
-* Code has tests = 1 pt
-* Code has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
-* Code has a persistent URL (eg. DOI) to a specific release = 1 pt
-* Data in UW Institutional Repository (not personal webpage) = 1 pt
-* Data in Figshare/Zenodo or similar open data repository that issues persistent URLs = 1 pt
-* Raw data for publications is placed in domain specific, proper repository = 3 pts
-* Raw data is published as soon as generated = 5 pts
-* Raw data is in open formats (eg. CSV, txt, etc.) = 1 pt
-* Online Lab Notebook = 2 pts
+* Code is developed in one or more [GitHub](https://github.com)/[BitBucket](https://BitBucket.com)/[GitLab](https://gitlab.com) or similar version-controlled open code repository = 1 pt
+* Code has one or more tests = 1 pt
+* One or more code repository has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
+* One or more code repository has a persistent URL (eg. DOI) to a specific release = 1 pt
+* One or more datasets in UW Institutional Repository (not personal webpage) = 1 pt
+* One or more datasets in [Figshare](http://www.Figshare.com)/[Zenodo](http://www.Zenodo.org) or domain specific open data repository that issues persistent URLs = 1 pt
+* One or more sets of raw data are published as soon as generated = 5 pts
+* One or more sets of raw data are in open formats (eg. CSV, txt, etc.) = 1 pt
+* One or more Online Lab Notebooks = 2 pts
 
 **Category Three - Open Access Products**
 
-* Grant proposals & data management plans online & Open Access = 1 pt
-* Preprint in arXiv, bioarXiv, PeerJ Preprint = 1 pt each
+* One or more grant proposals & data management plans online & Open Access = 1 pt
+* Preprint in [arXiv](http://www.arXiv.org), [bioarXiv](http://www.bioarXiv.org), [PeerJ](http://www.PeerJ.com) Preprint = 1 pt each
 * >75% of papers in last two years are Open Access = 5 pts
 * >50% of papers in last two years are Open Access = 2 pts 
-* [Publons](https://publons.com/) account = 1 pt 
+* [Publons](https://publons.com/) and/or [PubPeer](http://www.pubpeer.com/) account = 1 pt 
 
 -----
 
