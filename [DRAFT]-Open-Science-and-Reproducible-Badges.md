@@ -25,7 +25,7 @@ Use the points scale below to tally up your score. Your total score must include
 
 * Publication has complementing code & data repositories that can be used to reproduce results = 4 pts each 
 * Code repositories have detailed, plain-English README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
-* Computational environment captured (ie. in a virtual machine image/dockerfile/vagrantfile, etc.) in one or more research compendia = 1 pt
+* Computational environment captured (ie. in a virtual machine image/dockerfile/vagrantfile, etc.) in one or more [research compendia](http://biostats.bepress.com/bioconductor/paper2/) = 1 pt
 * Primary software tools for research are open source = 1 pt
 * Submit your code for review = 2 pts each
 * Perform code review for someone else = 2 pts each 
@@ -38,10 +38,10 @@ Use the points scale below to tally up your score. Your total score must include
 * Code has one or more tests = 1 pt
 * One or more code repository has an open license (eg. MIT/BSD/GPL2 etc.) = 1 pt
 * One or more code repository has a persistent URL (eg. DOI) to a specific release = 1 pt
-* One or more datasets in UW Institutional Repository (not personal webpage) = 1 pt
+* One or more datasets in an institutional repository (not personal webpage) = 1 pt
 * One or more datasets in [Figshare](http://www.Figshare.com)/[Zenodo](http://www.Zenodo.org) or domain specific open data repository that issues persistent URLs = 1 pt
 * One or more sets of raw data are published as soon as generated = 5 pts
-* One or more sets of raw data are in open formats (eg. CSV, txt, etc.) = 1 pt
+* One or more sets of raw data are in [open formats](https://en.wikipedia.org/wiki/Open_format) (eg. CSV, txt, etc.) = 1 pt
 * One or more [Online Lab Notebooks](https://en.wikipedia.org/wiki/Open_notebook_science) = 2 pts
 
 **Category Three - Open Access Products**
