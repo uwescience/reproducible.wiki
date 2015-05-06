@@ -26,7 +26,7 @@ Use the points scale below to tally up your score. Your total score must include
 * Publication has complementing code & data repositories that can be used to reproduce results = 4 pts each 
 * Code repositories have detailed, plain-English README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
 * Computational environment captured (ie. in a virtual machine image/dockerfile/vagrantfile, etc.) in one or more [research compendia](http://biostats.bepress.com/bioconductor/paper2/) = 1 pt
-* Primary software tools for research are open source = 1 pt
+* Primary software tools for research are [open source](https://en.wikipedia.org/wiki/Open_source) = 1 pt
 * Submit your code for review = 2 pts each
 * Perform code review for someone else = 2 pts each 
 * Have the substantive results of your publication reproduced by someone else using your code and data = 2 pts each
@@ -68,7 +68,7 @@ If you only read one paper on reproducible research and computational methods, i
 
 Stodden, V and Miguez, S 2014. Best Practices for Computational Science: Software Infrastructure and Environments for Reproducible and Extensible Research. _Journal of Open Research Software_ 2(1):e21, DOI: [http://dx.doi.org/10.5334/jors.ay](http://dx.doi.org/10.5334/jors.ay)
 
-If you want to read more, the UW Reproducibility and Open Science group at UW have collected some resources to help people get started with making their research more reproducible and open:
+If you want to read more, the UW Reproducibility and Open Science group have collected some resources to help people get started with making their research more reproducible and open:
 
 - [Guidelines](http://uwescience.github.io/reproducible/guidelines.html) for Reproducible and Open Science
 - [Goals and benefits](http://uwescience.github.io/reproducible/goals.html) of following these guidelines
