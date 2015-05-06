@@ -25,7 +25,7 @@ Use the points scale below to tally up your score. Your total score must include
 
 * Publication has complementing code & data repositories that can be used to reproduce results = 4 pts each 
 * Code repositories have README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
-* Computational environment has been documented or captured in the research compendium = 1 pt
+* Computational environment has been documented or captured in one or more research compendia = 1 pt
 * Primary software tools for research are open source = 1 pt
 * Submit your code for review = 2 pts each
 * Perform code review for someone else = 2 pts each 
@@ -42,7 +42,7 @@ Use the points scale below to tally up your score. Your total score must include
 * One or more datasets in [Figshare](http://www.Figshare.com)/[Zenodo](http://www.Zenodo.org) or domain specific open data repository that issues persistent URLs = 1 pt
 * One or more sets of raw data are published as soon as generated = 5 pts
 * One or more sets of raw data are in open formats (eg. CSV, txt, etc.) = 1 pt
-* One or more Online Lab Notebooks = 2 pts
+* One or more [Online Lab Notebooks](https://en.wikipedia.org/wiki/Open_notebook_science) = 2 pts
 
 **Category Three - Open Access Products**
 
