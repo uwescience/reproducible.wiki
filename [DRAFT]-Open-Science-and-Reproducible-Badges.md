@@ -24,7 +24,7 @@ Use the points scale below to tally up your score. Your total score must include
 **Category One - Reproducibility**
 
 * Publication has complementing code & data repositories that can be used to reproduce results = 4 pts each 
-* Code repositories have README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
+* Code repositories have detailed, plain-English README files describing the computational environment and dependencies (including version numbers) to facilitate independent reproduction = 1 pt each
 * Computational environment captured (ie. in a virtual machine image/dockerfile/vagrantfile, etc.) in one or more research compendia = 1 pt
 * Primary software tools for research are open source = 1 pt
 * Submit your code for review = 2 pts each
