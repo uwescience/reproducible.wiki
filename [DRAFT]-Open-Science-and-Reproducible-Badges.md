@@ -7,14 +7,14 @@ These are small signals that recognise your efforts to improve the reproducibili
 
 - have a low-stakes program to raise the visibility on campus of people doing reproducible research and open science
 - provide some simple incentives to working reproducibly and in the open
-- get researchers who are new to these ideas onto a trajectory of improvement. They might start at bronze, or with no badge, and they might want to try again the next year and get more recognition.
+- get researchers who are new to these ideas onto a trajectory of improvement. They might start at bronze, or with no badge, and they might want to try again in a few months and get more recognition.
 - communicate to people the key principles and tools for reproducible research and open science 
 
 ## How do I get a Reproducible Research & Open Science Badge?
 
 Badges will be awarded to individual researchers who self-certify by listing URLs of their research products as evidence of their eligibility for a badge. 
 
-Submit your evidence for each item by completing this survey: http://goo.gl/forms/jm08DOJ2EI (results of the survey are [here](https://docs.google.com/spreadsheets/d/1CrXOj26zohHvQ7RGzco4boqrXT7oNUeBZDPtFAyZdFQ/edit?usp=sharing)
+Submit your evidence for each item by completing this survey: http://goo.gl/forms/jm08DOJ2EI (results of the survey are [here](https://docs.google.com/spreadsheets/d/1CrXOj26zohHvQ7RGzco4boqrXT7oNUeBZDPtFAyZdFQ/edit?usp=sharing))
 
 Use the points scale below to tally up your score. Your total score must include at least one point from each of the three categories. 
 
