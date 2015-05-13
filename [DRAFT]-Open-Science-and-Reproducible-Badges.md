@@ -51,6 +51,7 @@ Use the points scale below to tally up your score. Your total score must include
 * >75% of papers in last two years are Open Access = 5 pts
 * >50% of papers in last two years are Open Access = 2 pts 
 * [Publons](https://publons.com/) and/or [PubPeer](http://www.pubpeer.com/) account = 1 pt 
+* An [ORCID](http://orcid.org/) ID = 1 pt
 
 -----
 
