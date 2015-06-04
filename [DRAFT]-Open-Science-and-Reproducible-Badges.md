@@ -43,6 +43,7 @@ Use the points scale below to tally up your score. Your total score must include
 * One or more sets of raw data are published as soon as generated = 5 pts
 * One or more sets of raw data are in [open formats](https://en.wikipedia.org/wiki/Open_format) (eg. CSV, txt, etc.) = 1 pt
 * One or more [Online Lab Notebooks](https://en.wikipedia.org/wiki/Open_notebook_science) = 2 pts
+* An account at one or more web-based code-hosting service (eg. [GitHub](https://github.com)/[BitBucket](https://BitBucket.com)/[GitLab](https://gitlab.com) or similar) = 1 pt
 
 **Category Three - Open Access Products**
 
